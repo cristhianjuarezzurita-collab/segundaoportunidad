@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prepara un pique macho cochabambino casero: ingredientes ajustables, pasos de preparación y consejos de emplatado.">
+  <title>Pique Macho | Sabor de Cochabamba</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Navegación: cada enlace lleva a una sección de esta misma página. -->
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="#inicio" aria-label="Sabor de Cochabamba, inicio">
+        <span class="marca-icono" aria-hidden="true">PM</span>
+        <span>Sabor de <strong>Cochabamba</strong></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#ingredientes">Ingredientes</a>
+        <a href="#preparacion">Preparación</a>
+        <a href="#emplatado">Emplatado</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero contenedor" id="inicio" aria-labelledby="titulo">
+      <div class="hero-texto">
+        <p class="etiqueta">BOLIVIA · COCINA PARA COMPARTIR</p>
+        <h1 id="titulo">Un buen pique.<br>Una gran <em>mesa.</em></h1>
+        <p class="presentacion">Papas doradas, carne salteada y el toque del locoto. Prepara un <strong>pique macho cochabambino</strong> y lleva el sabor de casa a la mesa.</p>
+        <a class="boton principal" href="#ingredientes">Vamos a cocinar <span aria-hidden="true">↗</span></a>
+        <dl class="datos-receta">
+          <div><dt>Tiempo estimado</dt><dd>45 minutos</dd></div>
+          <div><dt>Dificultad</dt><dd>Intermedia</dd></div>
+          <div><dt>Receta base</dt><dd>4 personas</dd></div>
+        </dl>
+      </div>
+
+      <!-- Ilustración SVG integrada: el proyecto no necesita imágenes externas. -->
+      <figure class="hero-visual">
+        <svg class="plato" viewBox="0 0 520 440" role="img" aria-labelledby="plato-titulo plato-descripcion">
+          <title id="plato-titulo">Ilustración de un pique macho</title>
+          <desc id="plato-descripcion">Una fuente con papas fritas, carne, salchichas, tomate, cebolla, locoto y huevo.</desc>
+          <defs>
+            <g id="papa"><rect width="92" height="18" rx="5" fill="#edb648"/><path d="M8 5h70" stroke="#ffdb7a" stroke-width="4" stroke-linecap="round"/></g>
+            <g id="carne"><path d="M0 8 14 0 48 6 56 25 40 38 8 31Z" fill="#753b28"/><path d="m12 12 25 5m-22 7 23 4" stroke="#a35b36" stroke-width="5" stroke-linecap="round"/></g>
+            <g id="salchicha"><rect width="48" height="25" rx="12" fill="#bc5b3b"/><path d="m16 5-5 15m20-15-5 15" stroke="#eb9270" stroke-width="3"/></g>
+            <g id="tomate"><path d="M0 0a52 52 0 0 1 72 26L0 0Z" fill="#bf3f2c"/><path d="m11 4 47 16" stroke="#f17b50" stroke-width="6" stroke-linecap="round"/></g>
+            <g id="huevo"><ellipse rx="33" ry="23" fill="#fff9df"/><ellipse rx="15" ry="14" fill="#edac25"/></g>
+          </defs>
+          <circle cx="260" cy="214" r="201" fill="#e5ddc6"/>
+          <ellipse cx="260" cy="263" rx="222" ry="137" fill="#bfae91" opacity=".35"/>
+          <ellipse cx="260" cy="241" rx="226" ry="147" fill="#fffaf0"/>
+          <ellipse cx="260" cy="236" rx="200" ry="122" fill="#e7ddc3" stroke="#cec2a8" stroke-width="2"/>
+          <use href="#papa" transform="translate(106 207) rotate(-29)"/>
+          <use href="#papa" transform="translate(154 168) rotate(23)"/>
+          <use href="#papa" transform="translate(241 168) rotate(-12)"/>
+          <use href="#papa" transform="translate(299 181) rotate(30)"/>
+          <use href="#papa" transform="translate(100 248) rotate(12)"/>
+          <use href="#papa" transform="translate(173 228) rotate(-26)"/>
+          <use href="#papa" transform="translate(258 240) rotate(18)"/>
+          <use href="#papa" transform="translate(322 253) rotate(-18)"/>
+          <use href="#papa" transform="translate(154 285) rotate(-6)"/>
+          <use href="#papa" transform="translate(245 290) rotate(13)"/>
+          <use href="#carne" transform="translate(148 185) rotate(-12)"/>
+          <use href="#carne" transform="translate(241 191) rotate(16)"/>
+          <use href="#carne" transform="translate(320 210) rotate(20)"/>
+          <use href="#carne" transform="translate(199 256) rotate(-15)"/>
+          <use href="#carne" transform="translate(287 274) rotate(-9)"/>
+          <use href="#salchicha" transform="translate(209 167) rotate(10)"/>
+          <use href="#salchicha" transform="translate(124 245) rotate(-21)"/>
+          <use href="#salchicha" transform="translate(283 236) rotate(-20)"/>
+          <use href="#salchicha" transform="translate(227 298) rotate(-7)"/>
+          <use href="#tomate" transform="translate(127 181) rotate(9)"/>
+          <use href="#tomate" transform="translate(287 164) rotate(11)"/>
+          <use href="#tomate" transform="translate(336 268) rotate(70)"/>
+          <use href="#huevo" transform="translate(174 279) rotate(-24)"/>
+          <use href="#huevo" transform="translate(346 201) rotate(28)"/>
+          <g fill="none" stroke="#f3e4e9" stroke-width="7">
+            <ellipse cx="224" cy="224" rx="34" ry="16" transform="rotate(-20 224 224)"/>
+            <ellipse cx="298" cy="270" rx="31" ry="14" transform="rotate(22 298 270)"/>
+          </g>
+          <g fill="none" stroke="#4e713b" stroke-width="9">
+            <ellipse cx="262" cy="181" rx="13" ry="8"/>
+            <ellipse cx="185" cy="237" rx="12" ry="8"/>
+            <ellipse cx="319" cy="245" rx="13" ry="8"/>
+          </g>
+          <path d="m393 105 9-19m-2 27 20-6m-25 187 15 9" stroke="#987549" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <figcaption><span aria-hidden="true">✦</span> Generoso, colorido y hecho para compartir.</figcaption>
+      </figure>
+    </section>
+
+    <div class="franja"><p>EL SECRETO ESTÁ EN EL EQUILIBRIO <span aria-hidden="true">✦</span> CRUJIENTE · JUGOSO · PICANTE</p></div>
+
+    <section class="seccion contenedor" id="ingredientes" aria-labelledby="titulo-ingredientes">
+      <div class="encabezado-seccion">
+        <div><p class="etiqueta">01 / TODO A MANO</p><h2 id="titulo-ingredientes">Los ingredientes.</h2></div>
+        <p>Una versión casera para compartir. Ajusta las porciones y marca lo que ya tienes.</p>
+      </div>
+      <div class="panel-ingredientes">
+        <div class="control-porciones" id="control-porciones" hidden>
+          <div><h3>¿Cuántos se sientan a la mesa?</h3><p>Las cantidades se ajustan a tu grupo.</p></div>
+          <div class="selector">
+            <button type="button" id="restar" aria-label="Quitar una porción">−</button>
+            <output id="porciones" aria-live="polite">4 personas</output>
+            <button type="button" id="sumar" aria-label="Añadir una porción">+</button>
+          </div>
+        </div>
+        <ul class="lista-ingredientes">
+          <li><label><input type="checkbox" class="ingrediente"><span><strong class="cantidad" data-base="600" data-unidad="g">600 g</strong> de carne de res en tiras</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong class="cantidad" data-base="800" data-unidad="g">800 g</strong> de papa para freír</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong class="cantidad" data-base="4" data-unidad="unidad(es)">4 unidad(es)</strong> de salchicha</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong class="cantidad" data-base="2" data-unidad="unidad(es)">2 unidad(es)</strong> de tomate</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong class="cantidad" data-base="1" data-unidad="unidad(es)">1 unidad(es)</strong> de cebolla morada</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong class="cantidad" data-base="1" data-unidad="unidad(es)">1 unidad(es)</strong> de locoto, o al gusto</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong class="cantidad" data-base="2" data-unidad="unidad(es)">2 unidad(es)</strong> de huevo para decorar (opcional)</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong>Aceite</strong> suficiente para freír y saltear</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong>Sal, pimienta y comino</strong> al gusto</span></label></li>
+          <li><label><input type="checkbox" class="ingrediente"><span><strong>Mostaza, kétchup y mayonesa</strong> al gusto (opcionales)</span></label></li>
+        </ul>
+        <div class="pie-lista"><p id="estado-ingredientes" role="status">Marca los ingredientes que ya tienes.</p><button class="boton-texto" id="reiniciar" type="button" hidden>Desmarcar ingredientes</button></div>
+      </div>
+      <p class="nota">Las fracciones de piezas son orientativas: usa media cebolla o ajusta a tu gusto. El locoto y los condimentos no necesitan aumentar en la misma proporción.</p>
+    </section>
+
+    <section class="fondo-suave" id="preparacion" aria-labelledby="titulo-preparacion">
+      <div class="seccion contenedor">
+        <div class="encabezado-seccion">
+          <div><p class="etiqueta">02 / MANOS A LA COCINA</p><h2 id="titulo-preparacion">Paso a paso,<br>con mucho sabor.</h2></div>
+          <p>Prepara cada parte por separado y reúne todo al final para conservar las texturas.</p>
+        </div>
+        <div class="progreso-cocina" id="progreso-cocina" hidden>
+          <label for="progreso">Tu avance <span id="estado-pasos" role="status">0 de 6 pasos completados</span></label>
+          <progress id="progreso" value="0" max="6">0 de 6</progress>
+        </div>
+        <ol class="pasos">
+          <li class="paso"><span class="numero" aria-hidden="true">01</span><div><h3>Prepara los cortes</h3><p>Lava las verduras. Pela las papas y córtalas en bastones; seca bien. Corta la carne en tiras, las salchichas en rodajas, el tomate en gajos y la cebolla en pluma. Usa una tabla aparte para la carne cruda.</p><label class="marcar-paso" hidden><input type="checkbox" class="paso-listo"> Paso 1 completado</label></div></li>
+          <li class="paso"><span class="numero" aria-hidden="true">02</span><div><h3>Dora las papas</h3><p>Calienta aceite en una olla o sartén profunda. Fríe las papas en tandas, sin amontonarlas, hasta que estén doradas y cocidas por dentro. Escurre y agrega sal. Evita que caiga agua en el aceite caliente.</p><label class="marcar-paso" hidden><input type="checkbox" class="paso-listo"> Paso 2 completado</label></div></li>
+          <li class="paso"><span class="numero" aria-hidden="true">03</span><div><h3>Alista el huevo</h3><p>Si lo utilizarás, coloca el huevo en una olla con agua y cuécelo hasta que la clara y la yema estén firmes. Enfría, pela y corta en mitades o cuartos. Resérvalo para la presentación.</p><label class="marcar-paso" hidden><input type="checkbox" class="paso-listo"> Paso 3 completado</label></div></li>
+          <li class="paso"><span class="numero" aria-hidden="true">04</span><div><h3>Saltea la carne y las salchichas</h3><p>Sazona la carne con sal, pimienta y un poco de comino. Calienta una sartén con un chorrito de aceite y cocina la carne en tandas. Incorpora las salchichas y termina de cocinar todo. Mantén caliente para servir.</p><label class="marcar-paso" hidden><input type="checkbox" class="paso-listo"> Paso 4 completado</label></div></li>
+          <li class="paso"><span class="numero" aria-hidden="true">05</span><div><h3>Añade frescura y picante</h3><p>Combina el tomate y la cebolla. Corta el locoto en rodajas y añade la cantidad que prefieras; puedes servirlo aparte. Lávate las manos después de manipularlo y evita tocarte los ojos.</p><label class="marcar-paso" hidden><input type="checkbox" class="paso-listo"> Paso 5 completado</label></div></li>
+          <li class="paso"><span class="numero" aria-hidden="true">06</span><div><h3>Reúne y sirve al momento</h3><p>Distribuye las papas en una fuente amplia. Agrega la carne y las salchichas, después el tomate, la cebolla y el locoto. Termina con el huevo opcional y acompaña con las salsas que prefieras.</p><label class="marcar-paso" hidden><input type="checkbox" class="paso-listo"> Paso 6 completado</label></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccion contenedor emplatado" id="emplatado" aria-labelledby="titulo-emplatado">
+      <div class="emplatado-intro"><p class="etiqueta">03 / EL TOQUE FINAL</p><h2 id="titulo-emplatado">También se come<br>con los ojos.</h2><p>Una fuente al centro, ingredientes a la vista y todo recién preparado. Así comienza una buena comida compartida.</p><span class="sello">DE LA SARTÉN A LA MESA</span></div>
+      <div class="consejos">
+        <article><span aria-hidden="true">01</span><div><h3>Construye una base crujiente</h3><p>Extiende las papas sin aplastarlas y evita cubrirlas con demasiado jugo para que conserven su textura.</p></div></article>
+        <article><span aria-hidden="true">02</span><div><h3>Deja que se vean los colores</h3><p>Reparte la carne y las salchichas. Coloca encima el tomate, la cebolla y unas rodajas de locoto.</p></div></article>
+        <article><span aria-hidden="true">03</span><div><h3>Termina a tu gusto</h3><p>Decora con el huevo, si lo elegiste. Ofrece las salsas y el locoto extra aparte para que cada persona se sirva.</p></div></article>
+      </div>
+    </section>
+    <aside class="cierre contenedor"><p class="etiqueta">LA MEJOR PARTE</p><p>La receta se termina<br>cuando la mesa se comparte.</p><a href="#inicio">Volver al inicio ↑</a></aside>
+    <noscript><p class="contenedor nota">Puedes leer toda la receta. Activa JavaScript para ajustar porciones y llevar el avance de la preparación.</p></noscript>
+  </main>
+  <footer class="contenedor pie"><p><strong>Pique Macho.</strong> Sabor de Cochabamba.</p><p>Proyecto educativo · HTML + CSS + JavaScript</p></footer>
+</body>
+</html>

@@ -1,0 +1,142 @@
+/* 1. Colores y estilos generales. */
+:root {
+  --fondo: #faf7ee;
+  --papel: #fffdf7;
+  --texto: #292d23;
+  --secundario: #626454;
+  --rojo: #a43b27;
+  --verde: #3f5436;
+  --borde: #dedccf;
+  --suave: #efeede;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 105px; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 16px/1.65 Arial, Helvetica, sans-serif; }
+[hidden] { display: none !important; }
+a { color: inherit; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+a, button, input { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--rojo); outline-offset: 5px; }
+input { accent-color: var(--verde); }
+h1, h2, h3, p, figure, dl { margin: 0; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.045em; }
+h1 { font-size: clamp(3.3rem, 6.2vw, 5.7rem); line-height: 1.04; }
+h2 { font-size: clamp(2.4rem, 4.4vw, 3.7rem); line-height: 1.08; }
+h3 { font-size: 1.08rem; line-height: 1.4; }
+.contenedor { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.etiqueta { color: var(--rojo); font-size: .71rem; letter-spacing: .15em; font-weight: 700; margin-bottom: 20px; }
+.seccion { padding-block: 88px; }
+.nota { font-size: .84rem; color: var(--secundario); margin-top: 18px; max-width: 800px; }
+.saltar { position: fixed; z-index: 10; top: -100px; left: 16px; background: var(--papel); padding: 12px 20px; }
+.saltar:focus { top: 12px; }
+
+/* 2. Encabezado y portada. */
+.cabecera { position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--borde); background: var(--fondo); }
+.barra { min-height: 87px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.marca { display: flex; align-items: center; gap: 12px; text-decoration: none; font-size: .86rem; line-height: 1.3; }
+.marca strong { display: block; }
+.marca-icono { display: grid; place-items: center; width: 43px; height: 43px; border: 1px solid var(--rojo); border-radius: 50%; font: 19px Georgia, serif; color: var(--rojo); }
+nav { display: flex; gap: 30px; font-size: .84rem; }
+nav a { text-decoration: none; padding-block: 10px; }
+nav a:hover { color: var(--rojo); text-decoration: underline; text-underline-offset: 6px; }
+.hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 30px; align-items: center; padding-block: 76px 70px; }
+h1 em { font-weight: 400; color: var(--rojo); }
+.presentacion { max-width: 470px; color: var(--secundario); margin-block: 25px 29px; }
+.presentacion strong { color: var(--texto); font-weight: 400; }
+.boton { display: inline-flex; align-items: center; justify-content: center; gap: 25px; padding: 14px 22px; border-radius: 3px; text-decoration: none; font-size: .85rem; font-weight: 700; }
+.principal { background: var(--rojo); color: white; }
+.principal:hover { background: #85301f; }
+.datos-receta { display: flex; gap: 28px; padding-top: 29px; margin-top: 29px; border-top: 1px solid var(--borde); }
+.datos-receta dt { font-size: .7rem; color: var(--secundario); }
+.datos-receta dd { margin: 4px 0 0; font-size: .82rem; font-weight: 700; }
+.hero-visual { min-width: 0; text-align: center; }
+.plato { display: block; width: 100%; height: auto; }
+figcaption { font-size: .73rem; color: var(--secundario); }
+figcaption span { color: var(--rojo); margin-right: 6px; }
+.franja { background: var(--verde); color: #fff9e8; text-align: center; padding: 17px 20px; font-size: .68rem; letter-spacing: .14em; }
+.franja span { margin-inline: 25px; color: #e1bb76; }
+
+/* 3. Ingredientes y selector de porciones. */
+.encabezado-seccion { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 34px; }
+.encabezado-seccion > p { max-width: 340px; color: var(--secundario); font-size: .94rem; }
+.panel-ingredientes { background: var(--papel); border: 1px solid var(--borde); border-radius: 6px; padding: 32px; }
+.control-porciones { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 25px; border-bottom: 1px solid var(--borde); }
+.control-porciones p { font-size: .83rem; color: var(--secundario); margin-top: 5px; }
+.selector { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+.selector button { border: 1px solid var(--borde); border-radius: 50%; background: transparent; color: var(--texto); width: 44px; height: 44px; font-size: 1.4rem; }
+.selector button:hover:not(:disabled) { background: var(--suave); }
+.selector button:disabled { opacity: .35; cursor: default; }
+.selector output { min-width: 100px; text-align: center; font-size: .86rem; font-weight: 700; }
+.lista-ingredientes { list-style: none; padding: 12px 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+.lista-ingredientes li { border-bottom: 1px solid var(--borde); }
+.lista-ingredientes label { display: flex; align-items: flex-start; gap: 12px; padding-block: 17px; cursor: pointer; font-size: .91rem; }
+.lista-ingredientes input, .marcar-paso input { width: 18px; height: 18px; flex-shrink: 0; margin: 4px 0 0; cursor: pointer; }
+.lista-ingredientes input:checked + span { text-decoration: line-through; color: var(--secundario); }
+.pie-lista { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; padding-top: 12px; }
+.pie-lista p { font-size: .8rem; color: var(--verde); }
+.boton-texto { border: 0; background: transparent; color: var(--rojo); text-decoration: underline; text-underline-offset: 4px; padding: 6px 0; font-size: .8rem; }
+
+/* 4. Preparación y barra de avance. */
+.fondo-suave { background: var(--suave); }
+.progreso-cocina { margin-bottom: 30px; }
+.progreso-cocina label { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 8px; font-size: .78rem; }
+.progreso-cocina label span { color: var(--secundario); }
+progress { display: block; width: 100%; height: 7px; accent-color: var(--verde); border: 0; border-radius: 10px; overflow: hidden; background: #d7d9c6; }
+progress::-webkit-progress-bar { background: #d7d9c6; }
+progress::-webkit-progress-value { background: var(--verde); }
+progress::-moz-progress-bar { background: var(--verde); }
+.pasos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+.paso { display: flex; gap: 20px; border-top: 1px solid #cdcfbd; padding-block: 28px; }
+.numero { font: italic 1.7rem Georgia, serif; color: var(--rojo); }
+.paso p { font-size: .9rem; color: var(--secundario); margin-top: 10px; }
+.marcar-paso { display: flex; gap: 8px; align-items: center; font-size: .77rem; color: var(--verde); margin-top: 15px; cursor: pointer; }
+.marcar-paso input { width: 16px; height: 16px; margin-top: 0; }
+.paso.completado h3::after { content: ' ✓'; color: var(--verde); }
+
+/* 5. Emplatado y pie de página. */
+.emplatado { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
+.emplatado-intro > p:not(.etiqueta) { color: var(--secundario); max-width: 360px; margin-top: 24px; font-size: .94rem; }
+.sello { display: inline-block; margin-top: 28px; border: 1px solid var(--borde); border-radius: 30px; padding: 9px 15px; font-size: .64rem; letter-spacing: .1em; color: var(--verde); }
+.consejos article { display: flex; gap: 22px; padding-block: 24px; border-bottom: 1px solid var(--borde); }
+.consejos article:first-child { padding-top: 0; }
+.consejos article > span { font: italic 1.5rem Georgia, serif; color: var(--rojo); }
+.consejos p { color: var(--secundario); font-size: .9rem; margin-top: 9px; }
+.cierre { text-align: center; background: #e8dfca; padding: 44px 24px; border-radius: 6px; }
+.cierre > p:not(.etiqueta) { font: 2rem/1.25 Georgia, serif; }
+.cierre .etiqueta { margin-bottom: 14px; }
+.cierre a { display: inline-block; margin-top: 24px; color: var(--rojo); font-size: .8rem; text-underline-offset: 5px; }
+.pie { padding-block: 38px; display: flex; justify-content: space-between; gap: 20px; color: var(--secundario); font-size: .73rem; }
+
+/* 6. Adaptación a tabletas y teléfonos. */
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; padding-top: 50px; gap: 25px; }
+  .hero-texto { max-width: 600px; }
+  .hero-visual { width: min(480px, 100%); margin-inline: auto; }
+  .encabezado-seccion { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .encabezado-seccion > p { max-width: 560px; }
+  .emplatado { gap: 40px; }
+  .control-porciones { align-items: flex-start; flex-direction: column; gap: 20px; }
+}
+@media (max-width: 560px) {
+  html { scroll-padding-top: 140px; }
+  .contenedor { width: calc(100% - 36px); }
+  .barra { flex-direction: column; align-items: flex-start; gap: 6px; padding-block: 14px 8px; }
+  nav { width: 100%; justify-content: space-between; gap: 10px; font-size: .78rem; }
+  .hero { padding-block: 40px; }
+  .hero .etiqueta { font-size: .62rem; }
+  .datos-receta { gap: 18px; justify-content: space-between; }
+  .datos-receta dt { font-size: .64rem; }
+  .datos-receta dd { font-size: .76rem; }
+  .franja { font-size: .58rem; line-height: 2; }
+  .franja span { margin-inline: 8px; }
+  .seccion { padding-block: 58px; }
+  .panel-ingredientes { padding: 22px; }
+  .lista-ingredientes, .pasos, .emplatado { grid-template-columns: 1fr; }
+  .paso { gap: 17px; }
+  .pie { flex-direction: column; gap: 6px; }
+  .cierre > p:not(.etiqueta) { font-size: 1.7rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
